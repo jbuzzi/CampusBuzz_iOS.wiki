@@ -17,6 +17,6 @@ Select a destination for the file. This folder contains the Xcode project we'll 
 ### Branch off
 Branches are essential to proposing changes and reviewing code on GitHub—and they’re always available in the top left corner of the repository view. Just select the current branch to switch branches or create a new one.
 
-Create your our branch features/[first name initial][last name] (e.g. features/jbuzzi) from develop.
+Create your our branch features/[first name initial]\[last name\] (e.g. features/jbuzzi) from develop.
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/2B2M1h35143N0V232a34/Screen%20Shot%202015-09-29%20at%204.37.46%20PM.png)
