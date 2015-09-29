@@ -10,5 +10,13 @@ You’ll find all the projects you’re working on listed in the sidebar. If you
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/2s3T3w3F1R0p0G3h3t2Y/Screen%20Shot%202015-09-29%20at%204.28.59%20PM.png)
 
+Select a destination for the file. This folder contains the Xcode project we'll be using.
 
+![](https://s3.amazonaws.com/f.cl.ly/items/1G2q2P3M373D362j2d1B/Screen%20Shot%202015-09-29%20at%204.29.20%20PM.png)
 
+### Branch off
+Branches are essential to proposing changes and reviewing code on GitHub—and they’re always available in the top left corner of the repository view. Just select the current branch to switch branches or create a new one.
+
+Create your our branch features/[first name initial][last name] (e.g. features/jbuzzi) from develop.
+
+![](https://s3.amazonaws.com/f.cl.ly/items/2B2M1h35143N0V232a34/Screen%20Shot%202015-09-29%20at%204.37.46%20PM.png)
