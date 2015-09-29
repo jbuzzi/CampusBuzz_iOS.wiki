@@ -47,8 +47,9 @@ Once you are ready to commit your changes to your feature branch. Review all the
 ### Create a pull request
 Once you’re happy with your commits, the code is stable, and you have completed the task you can open a pull request for review and discussion without leaving GitHub Desktop.
 
+**NOTIFY THE TECH MANAGER YOU HAVE DONE A PULL REQUEST HE WILL REVIEW THE CODE AND MERGE IT WITH DEVELOP**
+
 ![](https://s3.amazonaws.com/f.cl.ly/items/3h383q2d1S1w3b2t2j2Z/Screen%20Shot%202015-09-29%20at%204.56.37%20PM.png)
 
-**NOTIFY THE TECH MANAGER YOU HAVE DONE A PULL REQUEST HE WILL REVIEW THE CODE AND MERGE IT WITH DEVELOP**
 
 Contact Jorge Buzzi ([buzzi.jorge@gmail.com](mailto:buzzi.jorge@gmail.com)) for questions
