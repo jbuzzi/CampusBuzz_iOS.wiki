@@ -78,124 +78,125 @@ Checkout the branch and run
 
 Once you have written some code on your branch and would like to save your work, this is how you do so:
 
-Review the changes you made
+### Review the changes you made
 
 You can see a list of files you added, deleted or modified since your last commit by running
 
-git status
+`git status`
 
-To see the specific additions or deletion you made to a file run
+### To see the specific additions or deletion you made to a file run
 
-git diff <file-name>
+`git diff <file-name>`
 
-Add files to the staging area
+### Add files to the staging area
 
 You can add files to the list of files to be committed by running
 
-git add <file-name>
+`git add <file-name>`
 
 Alternatively you can add all new or modified files by running
 
-git add .
+`git add .`
 
 Wildcard works too such as
 
-git add <sub_folder_name/*>
+`git add <sub_folder_name/*>`
 
-If your changes include deleting a file, you should use git add -u instead of just git add to include those changes.
+If your changes include deleting a file, you should use `git add -u` instead of just `git add` to include those changes.
 
 If you accidentally add a file you don't want to commit you can remove it from the staging area by running
 
-git reset HEAD file-name
+`git reset HEAD file-name`
 
-Commit the changes on your branch
+### Commit the changes on your branch
 
-Once running git status shows all the files you would like to commit as staged to be committed, run
+Once running `git status` shows all the files you would like to commit as staged to be committed, run
 
-git commit -m "A description of your commit"
+`git commit -m "A description of your commit"`
 
 to commit the files.
 
-Review the commit history of your branch
+### Review the commit history of your branch
 
-git log
+`git log`
 
 Shows the commit history of your branch
 
-Share your branch on Github
+### Share your branch on Github
 
-git push
+`git push`
 
 Pushes your branch (or the commits since the last push) to Github
 
-Merging
+## Merging
 
 Here is how you go about merging code from other branches (or updates to master) into your branch
 
-Pull down any remote changes to the branch you want to merge in from Github
+### Pull down any remote changes to the branch you want to merge in from Github
 
-git checkout <other-branch-name>
+`git checkout <other-branch-name>`
 
-git pull <other-branch-name>
+`git pull <other-branch-name>`
 
-Merge the other branch into your branch
+### Merge the other branch into your branch
 
-git checkout <your-branch-name>
+`git checkout <your-branch-name>`
 
-git merge origin <other-branch-name>
+`git merge origin <other-branch-name>`
 
 If there is no conflict between your branch and the other branch you are done! However if both branches modified the same lines in the same file since the last commit they have in common, git will inform you that you will have to resolve merge conflicts. Git will display a list of files with merge conflicts and mark the location of the conflict and include both versions in the file. You will need to open each file with merge conflicts and update it to the version of the code that you would like to keep. While you are in the process of merging
 
-git status
+`git status`
 
 will give you a list of the files that still have unresolved conflicts. Once you resolved all the conflicts, commit the merged code by running
 
-git commit -m <a-commit-message>
+`git commit -m <a-commit-message>`
 
-Submitting your code to code review
+## Submitting your code to code review
 
 Once you are done with the work you intend to do on your branch, you should submit it to code review. Depending on various factors such as how large and independent your update is, your branch will be merged either into master or into a shared staging branch when it passes code review. Check with Nigel about which branch you will be opening a pull request against if you are not sure. To submit your code to code review you should:
 
-Merge the branch you are submitting your branch to into your branch
-Push your branch to Github
-Click open "Pull Request" from the branch view on Github
-Specify which branch you would like to open a pull request against (master is default) and click "Open Pull Request"
+1. Merge the branch you are submitting your branch to into your branch
+2. Push your branch to Github
+3. Click open "Pull Request" from the branch view on Github
+4. Specify which branch you would like to open a pull request against (master is default) and click "Open Pull Request"
+
 This creates a pull request and sends an email out to everyone on the team. Once a pull request is open, other members on the team can comment on individual lines of code which differ in your branch relative to the branch you are merging to.
 
-Other Useful Commands
+## Other Useful Commands
 
-Checking out a different version of a file
+### Checking out a different version of a file
 
-git checkout <file-name>
+`git checkout <file-name>`
 
 Can be used to load a committed version of a file. If you do not specify which commit you would like to load the file from, git checkout loads the file from the latest commit on your branch. Alternatively,
 
-git checkout <commit-id> <file-name>
+`git checkout <commit-id> <file-name>`
 
 loads the version of the file from the specified commit, and
 
-git checkout <other-branch-name> <file-name>
+`git checkout <other-branch-name> <file-name>`
 
 loads the version of the file from the tip of another branch. Be careful with git checkout because it clears uncommitted changes to your file and there is no way to restore those changes.
 
-Temporarily stashing your work
+### Temporarily stashing your work
 
-git stash
+`git stash`
 
 temporarily stores your uncommitted changes in the stash. An example of when this is useful if you want to work on a different branch before you are ready to commit your work. To retrieve your changes you can either run
 
-git stash pop
+`git stash pop`
 
 which deletes your stash after loading your stashed changes or
 
-git stash apply
+`git stash apply`
 
 which doesn't. New stashes are layered on top of old stashes in the stash history. You can see a list of your stashes using
 
-git stash list
+`git stash list`
 
 and apply an older stash using stash@{<stash_depth>}. For example:
 
-git stash apply stash@{2}
+`git stash apply stash@{2}`
 
 The stash exists outside of branches so you can stash changes in one branch and then apply them to a different branch.
