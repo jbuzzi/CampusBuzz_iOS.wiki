@@ -38,3 +38,8 @@ Once you start working on the code, all the changes you make will be reflected u
 If you are not seeing the changes select "Sync"
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/2w3P1T1305011X301W1l/Screen%20Shot%202015-09-29%20at%204.48.02%20PM.png) 
+
+Craft the perfect commit
+Once you are ready to commit your changes to your feature branch. Review all the changes and files are the correct ones. Add a clear summary of what exactly is the work you did and description and commit
+
+![](https://s3.amazonaws.com/f.cl.ly/items/3P1b1d2I42380r3n3W2j/Screen%20Shot%202015-09-29%20at%204.51.23%20PM.png)
