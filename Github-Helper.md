@@ -1,4 +1,5 @@
-You can use git command line interface, you can also use a graphical tool such as Github Desktop [https://desktop.github.com/](https://desktop.github.com/) or SourceTree [https://www.sourcetreeapp.com/](https://www.sourcetreeapp.com/). 
+### Download Github Desktop 
+[https://desktop.github.com/](https://desktop.github.com/)
 
 **DO NOT MERGE ANYTHING DIRECTLY TO THE DEVELOP BRANCH, ALWAY DO A PULL REQUEST FROM YOUR FEATURE BRANCH AND ONCE THE CODE IS REVIEWED IT WILL BE MERGED**
 
