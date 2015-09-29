@@ -1,5 +1,7 @@
 You can use git command line interface, you can also use a graphical tool such as Github Desktop [(https://desktop.github.com/)](https://desktop.github.com/) or SourceTree [(https://www.sourcetreeapp.com/)](https://www.sourcetreeapp.com/). 
 
+**DO NOT MERGE ANYTHING DIRECTLY TO DEVELOP BRANCH, ALWAY DO A PULL REQUEST FROM YOUR FEATURE BRACH AND ONCE THE CODE IS REVIEWED IT WILL BE MERGED**
+
 In addition to this cheat sheet, this tutorial is great and should help you get up to speed. Here is the link:
 
 [https://www.codeschool.com/courses/try-git](https://www.codeschool.com/courses/try-git)
