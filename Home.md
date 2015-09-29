@@ -12,5 +12,5 @@ Welcome to the CampusBuzz_iOS wiki!
 * Sinan Xie - [xiesinan3@gmail.com](mailto:xiesinan3@gmail.com)
 * Trevor Truog - [trevor.truog@gmail.com](mailto:trevor.truog@gmail.com)
 * Vinnie Kacinari - [vinnie@bu.edu](mailto:vinnie@bu.edu)
-* Xin Peng (Daniel) - [xinpeng@bu.edu](mailto:xinpeng@bu.edu)
+* Xin Peng - [xinpeng@bu.edu](mailto:xinpeng@bu.edu)
 * Yingchao Zhu - [finleyz@bu.edu](mailto:finleyz@bu.edu)
