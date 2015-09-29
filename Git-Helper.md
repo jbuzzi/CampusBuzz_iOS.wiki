@@ -1,7 +1,7 @@
 # Git Cheatsheet
-This page lists the most common actions you will be performing in git. It assumes that you will be using the git command line interface (since that is what I know how to use), although you can also use a graphical tool such as JGit for Eclipse. If you do use a tool such as JGit, the development steps and process will be the same except you will use the tool to issue the git commands. If something does not make sense or does not work let me know and I (Ana) can help, or if you figure it out on your own feel free to make updates or corrections to this document.
+You can use git command line interface, although you can also use a graphical tool such as . 
 
-In addition to this cheat sheet, the tutorial Nigel sent out is great and should help you get up to speed. Here is the link:
+In addition to this cheat sheet, this tutorial is great and should help you get up to speed. Here is the link:
 
 [https://www.codeschool.com/courses/try-git](https://www.codeschool.com/courses/try-git)
 
