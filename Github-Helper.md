@@ -23,7 +23,7 @@ Create your our branch features/[first name initial]\[last name\] (e.g. features
 
 Set the branch to your own branch and ALWAYS do your work using your own branch.
 
-** DO NOT WORK DIRECTLY ON DEVELOP, USE YOUR OWN FEATURE BRACH **
+**DO NOT WORK DIRECTLY ON DEVELOP, USE YOUR OWN FEATURE BRACH**
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/0d1u0e2d1B0K123G3y03/Screen%20Shot%202015-09-29%20at%204.40.14%20PM.png)
 
@@ -49,4 +49,6 @@ Once you’re happy with your commits, the code is stable, and you have complete
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/3h383q2d1S1w3b2t2j2Z/Screen%20Shot%202015-09-29%20at%204.56.37%20PM.png)
 
-** NOTIFY THE TECH MANAGER YOU HAVE DONE A PULL REQUEST HE WILL REVIEW THE CODE AND MERGE IT WITH DEVELOP **
+**NOTIFY THE TECH MANAGER YOU HAVE DONE A PULL REQUEST HE WILL REVIEW THE CODE AND MERGE IT WITH DEVELOP**
+
+Contact Jorge Buzzi ([buzzi.jorge@gmail.com](mailto:buzzi.jorge@gmail.com)) for questions
