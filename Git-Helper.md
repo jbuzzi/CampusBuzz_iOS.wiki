@@ -1,4 +1,3 @@
-# Git Cheatsheet
 You can use git command line interface, you can also use a graphical tool such as Github Desktop [(https://desktop.github.com/)](https://desktop.github.com/) or SourceTree [(https://www.sourcetreeapp.com/)](https://www.sourcetreeapp.com/). 
 
 In addition to this cheat sheet, this tutorial is great and should help you get up to speed. Here is the link:
@@ -51,31 +50,31 @@ Run
 
 from the command line in your git repository folder. The branch you are currently on will have an astrix next to it.
 
-To switch to a branch
+### To switch to a branch
 
 Run
 
-git checkout <branch-name>
+`git checkout <branch-name>`
 
-To create a new branch
+### To create a new branch
 
-git checkout -b <your-new-branch-name>
+`git checkout -b <your-new-branch-name>`
 
 The new branch will branch off whatever branch you were previously on and contain all the commits from that branch (on your local machine).
 
-To pull down a team member's branch, which has already been pushed to Github
+### To pull down a team member's branch, which has already been pushed to Github
 
-git fetch origin <remote-branch-name>
+`git fetch origin <remote-branch-name>`
 
-git checkout <remote-branch-name>
+`git checkout <remote-branch-name>`
 
-To update a branch that already exists locally with new commits from Github
+### To update a branch that already exists locally with new commits from Github
 
 Checkout the branch and run
 
-git pull
+`git pull`
 
-Committing your work
+## Committing your work
 
 Once you have written some code on your branch and would like to save your work, this is how you do so:
 
