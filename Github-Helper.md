@@ -23,7 +23,7 @@ Create your our branch features/[first name initial]\[last name\] (e.g. features
 
 Set the branch to your own branch and ALWAYS do your work using your own branch.
 
-*DO NOT WORK DIRECTLY ON DEVELOP, USE YOUR OWN FEATURE BRACH*
+** DO NOT WORK DIRECTLY ON DEVELOP, USE YOUR OWN FEATURE BRACH **
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/0d1u0e2d1B0K123G3y03/Screen%20Shot%202015-09-29%20at%204.40.14%20PM.png)
 
@@ -39,7 +39,14 @@ If you are not seeing the changes select "Sync"
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/2w3P1T1305011X301W1l/Screen%20Shot%202015-09-29%20at%204.48.02%20PM.png) 
 
-Craft the perfect commit
+### Craft the perfect commit
 Once you are ready to commit your changes to your feature branch. Review all the changes and files are the correct ones. Add a clear summary of what exactly is the work you did and description and commit
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/3P1b1d2I42380r3n3W2j/Screen%20Shot%202015-09-29%20at%204.51.23%20PM.png)
+
+### Create a pull request
+Once you’re happy with your commits, the code is stable, and you have completed the task you can open a pull request for review and discussion without leaving GitHub Desktop.
+
+![](https://s3.amazonaws.com/f.cl.ly/items/3h383q2d1S1w3b2t2j2Z/Screen%20Shot%202015-09-29%20at%204.56.37%20PM.png)
+
+** NOTIFY THE TECH MANAGER YOU HAVE DONE A PULL REQUEST HE WILL REVIEW THE CODE AND MERGE IT WITH DEVELOP **
