@@ -6,4 +6,4 @@ Welcome to the CampusBuzz_iOS wiki!
 
 # Team
 
-* Jorge Buzzi - [buzzi.jorge@gmail.com](buzzi.jorge@gmail.com)
+* Jorge Buzzi - [buzzi.jorge@gmail.com](mailto:buzzi.jorge@gmail.com)
