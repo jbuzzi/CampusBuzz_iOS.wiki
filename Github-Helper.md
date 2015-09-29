@@ -26,3 +26,15 @@ Set the branch to your own branch and ALWAYS do your work using your own branch.
 *DO NOT WORK DIRECTLY ON DEVELOP, USE YOUR OWN FEATURE BRACH*
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/0d1u0e2d1B0K123G3y03/Screen%20Shot%202015-09-29%20at%204.40.14%20PM.png)
+
+### Starting your day
+Before starting to work on anything ALWAYS update from develop first. This will make sure you have all the latest changes in your branch and prevent merge conflicts.
+
+![](https://s3.amazonaws.com/f.cl.ly/items/1T0i121i0s0S022f170o/Screen%20Shot%202015-09-29%20at%204.45.12%20PM.png)
+
+### Coding
+Once you start working on the code, all the changes you make will be reflected under Uncommitted Changes.
+
+If you are not seeing the changes select "Sync"
+
+![](https://s3.amazonaws.com/f.cl.ly/items/2w3P1T1305011X301W1l/Screen%20Shot%202015-09-29%20at%204.48.02%20PM.png) 
