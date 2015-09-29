@@ -7,7 +7,7 @@ In addition to this cheat sheet, the tutorial Nigel sent out is great and should
 
 ## Initial git set up
 
-Install git and set up your identity
+### Install git and set up your identity
 
 First, you should follow the instructions in the following two pages:
 
@@ -17,37 +17,37 @@ First, you should follow the instructions in the following two pages:
 
 for installing and setting up git.
 
-Set up git push to default to pushing the current branch
+### Set up git push to default to pushing the current branch
 
 From your command line run:
 
 `git config --global push.default current`
 
-Set up the text editor you want to use with git
+### Set up the text editor you want to use with git
 
 The default text editor that git will use (generally Vi) might not be the text editor you want to use (I use sublime text). You can change the text editor git will use by running
 
-git config --global core.editor <text-editor-cl>
+`git config --global core.editor <text-editor-cl>`
 
 from the command line. First you may need to set up your terminal to open your text editor of choice using <text-editor-cl>. If you need help with this let me know.
 
-Clone the class project repository
+### Clone the class project repository
 
 In your terminal, go to the folder where you want the class project to be located on you computer and type:
 
-git clone https://github.com/witboston/CS673.git
+`git clone https://github.com/witboston/CS673.git`
 
 Git should ask for your username and password and then create a folder named CS673 with the current master branch
 
-Git Branches
+## Git Branches
 
 You should write new code in git branches.
 
-To see which branches you have in your local git repository and which branch you are currently on
+### To see which branches you have in your local git repository and which branch you are currently on
 
 Run
 
-git branch
+`git branch`
 
 from the command line in your git repository folder. The branch you are currently on will have an astrix next to it.
 
