@@ -14,3 +14,8 @@ Welcome to the CampusBuzz_iOS wiki!
 * Vinnie Kacinari - [vinnie@bu.edu](mailto:vinnie@bu.edu)
 * Xin Peng - [xinpeng@bu.edu](mailto:xinpeng@bu.edu)
 * Yingchao Zhu - [finleyz@bu.edu](mailto:finleyz@bu.edu)
+
+# Bookmarks
+
+* [Google Group](https://groups.google.com/forum/#!forum/software-engineering-project-fall15)
+* [Google Drive](https://drive.google.com/drive/folders/0B9KQOYYnzUNJZVVTcnNxeGpsYnc)
