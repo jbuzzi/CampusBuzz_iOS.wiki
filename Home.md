@@ -6,4 +6,5 @@ Welcome to the CampusBuzz_iOS wiki!
 
 # Team
 
+* Group - [software-engineering-project-fall15@googlegroups.com](mailto:software-engineering-project-fall15@googlegroups.com)
 * Jorge Buzzi - [buzzi.jorge@gmail.com](mailto:buzzi.jorge@gmail.com)
