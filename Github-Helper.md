@@ -20,3 +20,9 @@ Branches are essential to proposing changes and reviewing code on GitHub—and t
 Create your our branch features/[first name initial]\[last name\] (e.g. features/jbuzzi) from develop.
 
 ![](https://s3.amazonaws.com/f.cl.ly/items/2B2M1h35143N0V232a34/Screen%20Shot%202015-09-29%20at%204.37.46%20PM.png)
+
+Set the branch to your own branch and ALWAYS do your work using your own branch.
+
+*DO NOT WORK DIRECTLY ON DEVELOP, USE YOUR OWN FEATURE BRACH*
+
+![](https://s3.amazonaws.com/f.cl.ly/items/0d1u0e2d1B0K123G3y03/Screen%20Shot%202015-09-29%20at%204.40.14%20PM.png)
