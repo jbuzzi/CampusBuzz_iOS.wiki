@@ -19,3 +19,4 @@ Welcome to the CampusBuzz_iOS wiki!
 
 * [Google Group](https://groups.google.com/forum/#!forum/software-engineering-project-fall15)
 * [Google Drive](https://drive.google.com/drive/folders/0B9KQOYYnzUNJZVVTcnNxeGpsYnc)
+* [Parse](https://www.parse.com/apps/campusbuzz--3/collections)
